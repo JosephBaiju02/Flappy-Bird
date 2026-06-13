@@ -1,0 +1,2236 @@
+fileFormatVersion: 2
+guid: 2242477c80e824c43a1f8e33cbfcd9f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3028843797619237106
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_0
+  - first:
+      213: -5001303908148437828
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_1
+  - first:
+      213: -4561133946181240693
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_2
+  - first:
+      213: 335599229034294550
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_3
+  - first:
+      213: 3741567129739655578
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_4
+  - first:
+      213: -4430035543856620939
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_5
+  - first:
+      213: -3822089909960428999
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_6
+  - first:
+      213: 7165992625904498086
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_7
+  - first:
+      213: 8429115218152209709
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_8
+  - first:
+      213: 7872081108920916189
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_9
+  - first:
+      213: -5483473539241287296
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_10
+  - first:
+      213: 3435553997651536362
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_11
+  - first:
+      213: 6341464390685209381
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_12
+  - first:
+      213: -58746710848001993
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_13
+  - first:
+      213: -3928390806445110986
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_14
+  - first:
+      213: 2552331255158829080
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_15
+  - first:
+      213: 4623261541612039627
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_16
+  - first:
+      213: -4350432165510783863
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_17
+  - first:
+      213: -6664834790808235504
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_18
+  - first:
+      213: 899315075292468769
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_19
+  - first:
+      213: 4544740185937911964
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_20
+  - first:
+      213: -1316629030113354382
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_21
+  - first:
+      213: 8213362460969047956
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_22
+  - first:
+      213: 6954940756037168498
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_23
+  - first:
+      213: 8851216312826537037
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_24
+  - first:
+      213: -2651651994790310619
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_25
+  - first:
+      213: -7737797117912235783
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_26
+  - first:
+      213: -5448222425035498909
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_27
+  - first:
+      213: 2605493221635795637
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_28
+  - first:
+      213: -2581669481244740618
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_29
+  - first:
+      213: -7700762355938027197
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_30
+  - first:
+      213: 3411111013271322080
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_31
+  - first:
+      213: 7657971641369001171
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_32
+  - first:
+      213: 6834464153330302644
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_33
+  - first:
+      213: -482916728542518544
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_34
+  - first:
+      213: 130905987737466139
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_35
+  - first:
+      213: -1591810857648882687
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_36
+  - first:
+      213: -8016496738626711856
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_37
+  - first:
+      213: -9207332337269509191
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_38
+  - first:
+      213: 3866810811520338665
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_39
+  - first:
+      213: 7648348387410161992
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_40
+  - first:
+      213: 3965268410832695304
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_41
+  - first:
+      213: 1355879829499780443
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_42
+  - first:
+      213: -2308190887210959028
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_43
+  - first:
+      213: 5022205057594878992
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_44
+  - first:
+      213: -1149763652461100259
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_45
+  - first:
+      213: -489013281449517811
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_46
+  - first:
+      213: -4164417760473522579
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_47
+  - first:
+      213: -6436550963862677255
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_48
+  - first:
+      213: -3016112269392186590
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_49
+  - first:
+      213: 3537081509339508498
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_50
+  - first:
+      213: 6144816979141319645
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_51
+  - first:
+      213: 2048223339202631646
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_52
+  - first:
+      213: -9212221691092033360
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_53
+  - first:
+      213: -4685103279127582271
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_54
+  - first:
+      213: 8959818511006310400
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_55
+  - first:
+      213: -6483787682828667861
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_56
+  - first:
+      213: -8191772816379095192
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_57
+  - first:
+      213: 4201528073331481381
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_58
+  - first:
+      213: 2991294587912167201
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_59
+  - first:
+      213: -3057008780085685020
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_60
+  - first:
+      213: 8121714761433590931
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_61
+  - first:
+      213: 8409229947600726150
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_62
+  - first:
+      213: -3340885136670613588
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_63
+  - first:
+      213: -2836295732086359070
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_64
+  - first:
+      213: -6053829190182954677
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_65
+  - first:
+      213: 4292274979745669445
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_66
+  - first:
+      213: -8403785220595585528
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_67
+  - first:
+      213: -1609221549900870387
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_68
+  - first:
+      213: -2624072331606996443
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_69
+  - first:
+      213: -8757283971043318085
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_70
+  - first:
+      213: 6284081554915882698
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_71
+  - first:
+      213: -6566187506724280842
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_72
+  - first:
+      213: 4418428744136845448
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_73
+  - first:
+      213: -2273723988912934231
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_74
+  - first:
+      213: 1056323664804065294
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_75
+  - first:
+      213: -1140478425515490406
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_76
+  - first:
+      213: 7446298840931430197
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_77
+  - first:
+      213: -8526706937375059277
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_78
+  - first:
+      213: 7417950305089921534
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_79
+  - first:
+      213: 6615753734836925697
+    second: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 256
+        width: 144
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57cde7f7f6d66f1488865445ca0e5ccf
+      internalID: -1177932006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 256
+        width: 144
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dd61c3fbe44028468383a89683257a5
+      internalID: 838921037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 456
+        width: 168
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c62f8d2f10ceea48bc18c0b72332f47
+      internalID: -947299600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 493
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 501ae67a03d25fb439401df58ad0aaf5
+      internalID: -246816514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 502
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954a410f7c9e9d24f99f77e7272dfd46
+      internalID: -710315149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 490
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 350480167c61dca448f5b270a4f2d0ac
+      internalID: -875873298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 472
+        width: 40
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954ad3bd3a0b4944b9aed27827967fe0
+      internalID: -79610493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 476
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c974a4b236b1b0a43a92afbc04fba0f1
+      internalID: 1560084128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 456
+        width: 40
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5a693c1cae9e3d47acd7e5ef9e19d39
+      internalID: -2046922722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 460
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b06daa18dd49174290eb1f4fad6f6de
+      internalID: 541004869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 432
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c98d5f6c72f02cd47be2e3fed076d990
+      internalID: 2115874581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 428
+        width: 58
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b91e2905a1f428d4da00deb0cb205eaa
+      internalID: -1008445184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 432
+        width: 49
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b687d16292b0fbf4b9f9957f4dbd8aad
+      internalID: 1211049669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 432
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 019557435e4d11a4e9a90a0f987057ad
+      internalID: 1108578282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 434
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 363c0faea3666074c9ffddcb2df6f5ba
+      internalID: -1041242733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 423
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ed51e924d3039439879e01a747457b
+      internalID: -780779237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 409
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bcb049503cf7ef41bcc1cb6faaa7d75
+      internalID: 230724899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 397
+        width: 89
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7d2a9791f2580c41b01f617fe09b707
+      internalID: -584690383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 415
+        width: 24
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8ed493432898c44396eeb05c6af3027
+      internalID: 1475681654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 415
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375643243787c6f47a5ced96c49b2ef0
+      internalID: -295354341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 415
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7696258487960554badbca6dbfc2af33
+      internalID: -1559944537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 415
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd8d5848e7ece548b0e0d9c99710aec
+      internalID: -680469184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 415
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a14b4d4e592ad845b11cf9b1115e9b0
+      internalID: -589795039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 415
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1c07b1bb036e141a1e80ba23c2c93d
+      internalID: -751725942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_24
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 415
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfeace68b4a2aa944bb02395b6dc3c39
+      internalID: -1797753221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_25
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 405
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c1084710e89fb946af769f0e70f644a
+      internalID: -1678766520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_26
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 395
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65082ecb3818bd642a9d37cecda176fb
+      internalID: -1290175997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_27
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 379
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73d986a68c853da469a00282016c29bb
+      internalID: 1692753773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_28
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 372
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc0d9e6ceeac1e24284b537e39d0296f
+      internalID: 1150074235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_29
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 379
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77a0904f6e21dee4b9112ea2cbab6aee
+      internalID: -970213162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_30
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 365
+        width: 52
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23e67aa16afd3394383261dd73c58f11
+      internalID: -188472572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_31
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 365
+        width: 52
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95410f500aecf014c9837e1ac0b8cb4d
+      internalID: -1051846699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_32
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 356
+        width: 40
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c6f839a93b0cef4c82b6df4e70dc693
+      internalID: -1203025732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_33
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 356
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c48232845d1607b4181f195d1a1fc7b2
+      internalID: 2013293125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_34
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 334
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 408c534bc899ed942855985c6fef11b3
+      internalID: -1071671836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_35
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 334
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1c69b8a8800bf54a8bf9d1ec3bb8053
+      internalID: 734888496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_36
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 334
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c0e24785b6292b4db0d2d319aeecfa7
+      internalID: -862621965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_37
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 334
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d946ca2e3731b764090fed1785bdb709
+      internalID: -1966868046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_38
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 310
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d8643d74cc99c34c99fef70217bc00e
+      internalID: 163257956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_39
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 310
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc5889376e8cd1f4da67edac2584f17f
+      internalID: -304156604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_40
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 310
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a1d95fb06e8cd4ea84341e13c0de9b
+      internalID: 742077769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_41
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 310
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e4dd66c0f06b024bb910d40d5ec5513
+      internalID: 1168129197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_42
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 290
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6966c617c5715554c99466036cd0c010
+      internalID: 2138476872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_43
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 296
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 821105facd6dffd4092c36afb6fd0657
+      internalID: -1959524817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_44
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe6bf6f659cfda44f952184c6922e4d4
+      internalID: 1732614075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_45
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 260
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af6960eae13cf9e48ba94c4b63267a38
+      internalID: 143912450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_46
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 196
+        width: 113
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c5d14d07c6da9d4688f8697d1e45b51
+      internalID: -536217564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_47
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 232
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58988d13a38f6cd4da344c8e814332c7
+      internalID: 1951938034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_48
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 208
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed2f6e3ba09c62a42811b47e5f744947
+      internalID: -659864269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_49
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 192
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc41e0fdb7d4499478f0c1fbfdc44f25
+      internalID: 452994328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_50
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 196
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5adbeecc106512a4ea66146550bf4819
+      internalID: -1989906061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 26
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e92671e699a2b04ea55253fc561bace
+      internalID: -751117406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_52
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 29
+        width: 26
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48c598edbfdc437468cae017b4dd8706
+      internalID: -1068187766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_53
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 29
+        width: 26
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6becce65551113f42b7b8197beb6d47b
+      internalID: 1662008018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_54
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 29
+        width: 26
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7cdddf67555b1f4fa0c73bbd996e587
+      internalID: 963336230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_55
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 171
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9419615c2a84d214fbc9b287f2cbd874
+      internalID: -719354453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_56
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 168
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 652f61dd881c18541beb69b2b017a6f7
+      internalID: 565947944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_57
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 145
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f71d4e63a0077de40b6e99aef39c14a5
+      internalID: -1024850642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_58
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 156
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 581f9360c38b532498e6f9c5fae4e68d
+      internalID: 581104831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_59
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 141
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dffe098b583bdab42835fd3c3106a1c1
+      internalID: -1903053883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_60
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 119
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c5fdce577c1ded4abe8f36eb2b8b070
+      internalID: -1737567797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_61
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 130
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d2f386260d13974395fcdd35c73f620
+      internalID: -1661340432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_62
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 121
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfe9e0c0ecb27cf439c15040a82183af
+      internalID: 1090215167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_63
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 114
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4470b7dc50793b448ba827c42b0644b5
+      internalID: -471192845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_64
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 93
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3f5a4ecffbe7a74786d265764b06c20
+      internalID: 693320080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_65
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 104
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40115e2194dccd243845bf44e7f3d754
+      internalID: 1850068460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_66
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 95
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e48f58d8db682cb4eb3aee16864fb0cb
+      internalID: -1243281707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_67
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 67
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc933d66a70331242b5f4909ff1590a2
+      internalID: 1682069843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_68
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 78
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bbfb1a990b3bcd4ebede1b386a8d1e2
+      internalID: 1538302256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_69
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 69
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00703399556137c48afc3f49542e814f
+      internalID: 423911648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_70
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f9588aa19ea8a740b700577b52ed575
+      internalID: -310915028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_71
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 39
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c76a0d69bca0d8a40b202056ec9179b6
+      internalID: 263093921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_72
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 13
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10aa933bffbb1014aac06cee6fd87769
+      internalID: 123577622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_73
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 25
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4881eeaa5b850554885ad60ea7f4d065
+      internalID: 466231483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_74
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 9
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fddf3d386ded6b8498aef78ec5904568
+      internalID: -488550924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_75
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 9
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fafd727ab7eb140b98c1da14a32516
+      internalID: -2008269345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_76
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 9
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa56f2a939072948860bc87aba2c950
+      internalID: -2032740409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_77
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 9
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 514439a947807eb43887221430681793
+      internalID: 816037945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_78
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 13
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a7e0ef3c4a566742b64ca025970e13f
+      internalID: -768002333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_79
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 4
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f85417fe5eefa47a8b2eec689ff308
+      internalID: 1837245887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_80
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 068765ead70b70042afec943dba45734
+      internalID: -961803998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8d86663c4938c494d90f9724876b0ad4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_0: -1177932006
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_1: 838921037
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_10: 2115874581
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_11: -1008445184
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_12: 1211049669
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_13: 1108578282
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_14: -1041242733
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_15: -780779237
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_16: 230724899
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_17: -584690383
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_18: 1475681654
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_19: -295354341
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_2: -947299600
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_20: -1559944537
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_21: -680469184
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_22: -589795039
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_23: -751725942
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_24: -1797753221
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_25: -1678766520
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_26: -1290175997
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_27: 1692753773
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_28: 1150074235
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_29: -970213162
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_3: -246816514
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_30: -188472572
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_31: -1051846699
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_32: -1203025732
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_33: 2013293125
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_34: -1071671836
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_35: 734888496
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_36: -862621965
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_37: -1966868046
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_38: 163257956
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_39: -304156604
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_4: -710315149
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_40: 742077769
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_41: 1168129197
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_42: 2138476872
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_43: -1959524817
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_44: 1732614075
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_45: 143912450
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_46: -536217564
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_47: 1951938034
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_48: -659864269
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_49: 452994328
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_5: -875873298
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_50: -1989906061
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_51: -751117406
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_52: -1068187766
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_53: 1662008018
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_54: 963336230
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_55: -719354453
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_56: 565947944
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_57: -1024850642
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_58: 581104831
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_59: -1903053883
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_6: -79610493
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_60: -1737567797
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_61: -1661340432
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_62: 1090215167
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_63: -471192845
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_64: 693320080
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_65: 1850068460
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_66: -1243281707
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_67: 1682069843
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_68: 1538302256
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_69: 423911648
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_7: 1560084128
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_70: -310915028
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_71: 263093921
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_72: 123577622
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_73: 466231483
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_74: -488550924
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_75: -2008269345
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_76: -2032740409
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_77: 816037945
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_78: -768002333
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_79: 1837245887
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_8: -2046922722
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_80: -961803998
+      Mobile - Flappy Bird - Miscellaneous - Version 1.2 Sprites_9: 541004869
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
